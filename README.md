@@ -38,6 +38,10 @@ node drill.mjs freight-backup manager
 
 Share the rep view before the drill. The manager view contains the first buyer line, private reason, and sample exchange. The CLI runs offline with Node.js and no dependencies.
 
+## Practice in a browser
+
+Start in the [drill library](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/drill-library), or choose [SaaS](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-saas), [staffing](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-staffing), [freight](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-freight), [solar](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-solar), [medical device](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-medical-device), or [financial services](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-financial-services). Enter a first reply, reveal the buyer’s concern, then replay the objection. The browser keeps your answers in the tab so you can compare them.
+
 ## Five buyer lines to run next
 
 | Practice situation | Read this aloud | Hidden buyer reason | Listen for |
