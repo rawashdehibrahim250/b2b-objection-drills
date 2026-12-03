@@ -1,0 +1,138 @@
+{
+  "version": 1,
+  "fictional": true,
+  "drills": [
+    {
+      "id": "saas-incumbent",
+      "industry": "SaaS",
+      "brief": "A sales operations manager hears from a reporting software seller.",
+      "objection": "We already have a tool for this.",
+      "buyerContext": "They export pipeline data to a spreadsheet before Monday's forecast meeting.",
+      "weakAnswer": "We integrate with the tools you already use.",
+      "followUpQuestion": "What do you still take out of the tool before your forecast meeting?",
+      "buyerFollowUp": "We put the renewal risks in a separate sheet.",
+      "listenFor": "Did the rep find work that the buyer still has to do?"
+    },
+    {
+      "id": "saas-rollout",
+      "industry": "SaaS",
+      "brief": "A revenue operations lead is evaluating a workflow product.",
+      "objection": "We can't change the process in the middle of the quarter.",
+      "buyerContext": "The buyer can consider one team after the close, but needs to avoid a systemwide migration.",
+      "weakAnswer": "Implementation is quick, so this shouldn't disrupt you.",
+      "followUpQuestion": "Which parts of the process have to stay untouched through the close?",
+      "buyerFollowUp": "The approval flow has to stay. We could test the new reporting view with one team afterward.",
+      "listenFor": "Did the rep ask which change creates the real risk before proposing any rollout?"
+    },
+    {
+      "id": "staffing-hr",
+      "industry": "Staffing",
+      "brief": "A recruiter calls an operations manager at a site with open shifts.",
+      "objection": "You need to go through HR.",
+      "buyerContext": "HR approves agencies. The operations manager has the shift schedule and owns coverage.",
+      "weakAnswer": "Great, can you give me the HR contact?",
+      "followUpQuestion": "Who decides which shifts need cover before HR approves an agency?",
+      "buyerFollowUp": "I do. Right now Sundays are the problem.",
+      "listenFor": "Did the rep find both the operating need and the approval owner?"
+    },
+    {
+      "id": "staffing-resumes",
+      "industry": "Staffing",
+      "brief": "A hiring manager speaks with a search recruiter about an open role.",
+      "objection": "Send me a few résumés and we'll see.",
+      "buyerContext": "The manager rejected the last shortlist because candidates could not work the required shift.",
+      "weakAnswer": "Of course. I'll send several profiles by Friday.",
+      "followUpQuestion": "What made the last few profiles unusable?",
+      "buyerFollowUp": "They looked right on paper, but none could work evenings.",
+      "listenFor": "Did the rep identify a screening rule before promising candidates?"
+    },
+    {
+      "id": "freight-backup",
+      "industry": "Freight",
+      "brief": "A broker calls a shipper who already uses another brokerage.",
+      "objection": "We're covered on that lane.",
+      "buyerContext": "The incumbent handles regular weekday loads. Short notice weekend pickups are harder to cover.",
+      "weakAnswer": "We can beat the rate if you send over the lane.",
+      "followUpQuestion": "When does that lane get hard to cover?",
+      "buyerFollowUp": "When a Friday pickup gets moved to Sunday.",
+      "listenFor": "Did the rep find an actual coverage gap before talking price?"
+    },
+    {
+      "id": "freight-tracking",
+      "industry": "Freight",
+      "brief": "A logistics manager is considering adding a backup broker.",
+      "objection": "Your rates aren't the issue. Last time nobody told us the truck would miss pickup.",
+      "buyerContext": "The warehouse lost a dock slot because the update came after the scheduled pickup.",
+      "weakAnswer": "Our tracking is better than what you used last time.",
+      "followUpQuestion": "How early would the warehouse need the update to move the dock slot?",
+      "buyerFollowUp": "Two hours gives them time to rearrange the shift.",
+      "listenFor": "Did the rep learn the action the update must enable and when it is needed?"
+    },
+    {
+      "id": "solar-payback",
+      "industry": "Solar",
+      "brief": "A homeowner is discussing a solar proposal.",
+      "objection": "How do I know it'll be worth it if I move?",
+      "buyerContext": "The homeowner may sell in three years and wants to understand how that affects the decision.",
+      "weakAnswer": "You'll make the money back on the sale.",
+      "followUpQuestion": "When are you most likely to move, and which costs are you comparing before then?",
+      "buyerFollowUp": "Maybe three years. I want to see what I'd pay in that time either way.",
+      "listenFor": "Did the rep ask about timing and costs without promising savings or resale value?"
+    },
+    {
+      "id": "solar-roof",
+      "industry": "Solar",
+      "brief": "A homeowner is considering a roof-mounted system.",
+      "objection": "I'm already paying to fix the roof. I can't risk doing it twice.",
+      "buyerContext": "The roofer has not inspected the structure yet, so the homeowner needs the roof condition established first.",
+      "weakAnswer": "The panels won't cause any problems.",
+      "followUpQuestion": "What has your roofer been able to confirm about the roof so far?",
+      "buyerFollowUp": "Nothing yet. They haven't been up there.",
+      "listenFor": "Did the rep identify the missing assessment without making a guarantee?"
+    },
+    {
+      "id": "device-applicability",
+      "industry": "Medical device",
+      "brief": "A clinician asks a medical device representative about an approved evidence packet.",
+      "objection": "Does that study tell me anything about the patients I actually see?",
+      "buyerContext": "The clinician wants to know whether the study population included a specific patient group.",
+      "weakAnswer": "It was a strong study, so it should carry over.",
+      "followUpQuestion": "Which part of your patient population are you trying to match to the study?",
+      "buyerFollowUp": "Patients with the same prior treatment are the group I care about.",
+      "listenFor": "Did the rep identify the evidence question without extrapolating or making a clinical claim?"
+    },
+    {
+      "id": "device-training",
+      "industry": "Medical device",
+      "brief": "A clinic manager discusses a proposed device evaluation.",
+      "objection": "We don't have staff time for another training day.",
+      "buyerContext": "The manager can cover a short handover but needs to know which roles require training before scheduling anything.",
+      "weakAnswer": "It won't take long, so we can fit it in.",
+      "followUpQuestion": "Which roles would need cover to attend training?",
+      "buyerFollowUp": "The nurses on intake. It takes two of them off the floor if they're both in the session.",
+      "listenFor": "Did the rep learn who needs cover without inventing training time?"
+    },
+    {
+      "id": "finance-existing",
+      "industry": "Financial services",
+      "brief": "A treasury manager talks to a vendor about business payment workflows.",
+      "objection": "Our bank already handles this.",
+      "buyerContext": "The bank processes payments. The buyer still reconciles exceptions manually.",
+      "weakAnswer": "Our platform will save you more than the bank.",
+      "followUpQuestion": "Which payment exceptions still need someone on your team to resolve them?",
+      "buyerFollowUp": "Returned payments. Someone has to match them and let the account owner know.",
+      "listenFor": "Did the rep identify a workflow gap without promising savings or giving financial advice?"
+    },
+    {
+      "id": "finance-review",
+      "industry": "Financial services",
+      "brief": "A finance operations lead is evaluating a change to a vendor workflow.",
+      "objection": "Security will ask for a packet before anyone looks at this.",
+      "buyerContext": "The buyer has a required vendor intake checklist. Reviewing documents comes before a pilot decision.",
+      "weakAnswer": "We've passed lots of security reviews. Can we start a pilot first?",
+      "followUpQuestion": "Which items does your checklist need before your team can even assess a pilot?",
+      "buyerFollowUp": "A data-flow diagram and answers on how access is revoked.",
+      "listenFor": "Did the rep ask for specific requirements and avoid unsupported security claims?"
+    }
+  ]
+}

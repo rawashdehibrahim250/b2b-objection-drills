@@ -1,2 +1,55 @@
-# b2b-objection-drills
-12 fictional B2B buyer objections, private manager cues, and a 12-minute drill runner. Maintained by RepCabin.
+# The 12-minute objection drill for sales managers
+
+Run a 12-minute sales objection drill by keeping one buyer objection fixed, letting a rep answer without interruption, then replaying the exchange after one concrete correction. Write down the rep’s exact words and the buyer’s next response. Those two lines tell you what to coach and whether the second attempt changed the conversation.
+
+| Time | Manager does | Keep |
+| --- | --- | --- |
+| 0 to 2 | Pick one buyer line and one reason behind it. Give the rep the offer and who they are calling. Keep the reason to yourself. | Buyer line and scenario |
+| 2 to 5 | Say the objection as the buyer. Give one more turn after the rep answers. | Exact rep answer and buyer response |
+| 5 to 8 | Read those two lines back. Pick the first point where the rep moved away from the buyer’s concern. Give one change. | One specific revision |
+| 8 to 11 | Start again from the same buyer objection and keep the hidden reason fixed. | Exact second answer and buyer response |
+| 11 to 12 | Agree on which line to keep and where to use it. | One line to practice tomorrow |
+
+## A worked example
+
+The following exchange is fictional.
+
+**Buyer:** “We already have a vendor.”
+
+**First answer:** “I can send our overview. We do the same work for a lot of teams.”
+
+**Buyer’s next line:** “Sure, send it over.”
+
+**What to fix:** The rep said what they would send. The buyer still gave no reason to look at a second vendor. Ask what would change their mind before sending anything.
+
+**Retry:** “Fair. When does your current vendor leave you needing a backup?”
+
+**Buyer’s next line:** “Weekend coverage. Our usual team doesn’t handle Sundays.”
+
+## Run the drill from your terminal
+
+The [JSON dataset](drills.json) has 12 fictional exercises across SaaS, staffing, freight, solar, medical devices, and financial services. Each has a client-facing role, one buyer objection, a reason the manager keeps private, and a concrete cue for what to listen for on the replay. They are examples to rehearse, so actual product claims still need the seller’s own approved evidence.
+
+```sh
+node drill.mjs list
+node drill.mjs freight-backup rep
+node drill.mjs freight-backup manager
+```
+
+Share the rep view before the drill. The manager view contains the first buyer line, private reason, and sample exchange. The CLI runs offline with Node.js and no dependencies.
+
+## Five buyer lines to run next
+
+| Practice situation | Read this aloud | Hidden buyer reason | Listen for |
+| --- | --- | --- | --- |
+| SaaS cold call | “We have a tool for this.” | The team has to export to a spreadsheet before its Monday meeting. | Does the rep ask what still takes manual work? |
+| Staffing | “You need to go through HR.” | An uncovered shift is the hiring manager’s problem, but HR owns approvals. | Does the rep learn both who approves and who needs the shift filled? |
+| Freight | “We’re covered on that lane.” | The current broker is reliable on weekdays. | Does the rep find the limits of current coverage? |
+| Solar | “How do I know it’s worth it?” | The homeowner expects to move within a few years. | Does the rep ask about timing before discussing payback? |
+| Medical device | “What evidence would change our process?” | The buyer wants evidence relevant to their patient population. | Does the rep learn which evidence matters and avoid making a claim they cannot support? |
+
+Save this worksheet in your team’s playbook or run the incumbent-vendor objection out loud with [RepCabin’s free fictional AI buyer](https://repcabin.com/try). The practice room opens without signup.
+
+If you’re comparing vendors, use the [same-objection comparison worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/) to keep the first reply and replay fixed.
+
+The scripts and drill data are available under the [MIT License](LICENSE).
