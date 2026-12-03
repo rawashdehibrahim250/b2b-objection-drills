@@ -77,6 +77,10 @@ Run `npm test` to verify the tools over a real MCP connection. Run `npm run veri
 
 Start in the [drill library](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/drill-library), or choose [SaaS](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-saas), [staffing](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-staffing), [freight](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-freight), [solar](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-solar), [medical device](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-medical-device), or [financial services](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-financial-services). Enter a first reply, reveal the buyer’s concern, then replay the objection. The browser keeps your answers in the tab so you can compare them.
 
+## Use the standalone Agent Skill
+
+Copy the [`repcabin-objection-drills` folder](skills/repcabin-objection-drills) into a skills directory supported by your agent. It includes its own copy of the 12-drill dataset and supports a rep workflow and a manager workflow. The skill does not require a local MCP server.
+
 ## Five buyer lines to run next
 
 | Practice situation | Read this aloud | Hidden buyer reason | Listen for |
