@@ -74,7 +74,7 @@ Use Node.js 22 or newer. Add a local MCP connection using your checkout’s abso
 
 Call the review tool after the rep answers. The provided example is fictional. The local server makes no network requests or writes. Your MCP client may have its own transcript handling.
 
-The vendor tool reads the [published evidence snapshot](roleplay-evidence.json), covering RepCabin, Yoodli, Hyperbound, and PitchMonster. Use the returned source links to confirm the modes available to your team. The [feedback timing worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-feedback-comparison) gives you one fictional objection to try across vendors.
+The vendor tool reads the [published evidence snapshot](roleplay-evidence.json), covering RepCabin, Yoodli, Hyperbound, and PitchMonster. Use the returned source links to confirm the modes available to your team. The [feedback timing worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-feedback-comparison) gives you one fictional objection to try across vendors. With WebMCP enabled, browser agents can open the [pricing worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/pricing) to call the quote calculator or retrieve vendor sources. The [public JSON](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/roleplay-evidence.json) is also available directly.
 
 Run `npm test` to verify the tools over a real MCP connection. Run `npm run verify:live` to check the published pages, canonicals, sitemap, and drill-data parity. The [daily GitHub workflow](.github/workflows/drill-verification.yml) runs these two checks. It checks availability and markup, and does not measure search positions or AI citations.
 
