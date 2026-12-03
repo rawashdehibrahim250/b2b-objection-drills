@@ -1,0 +1,67 @@
+name: Publish MCP bundle and registry listing
+
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: public-mcp-release
+  cancel-in-progress: false
+
+jobs:
+  release:
+    if: github.ref == 'refs/heads/main'
+    runs-on: ubuntu-24.04
+    timeout-minutes: 8
+    permissions:
+      contents: write
+    outputs:
+      tag: ${{ steps.publish.outputs.tag }}
+    steps:
+      - uses: actions/checkout@d23441a48e516b6c34aea4fa41551a30e30af803
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@249970729cb0ef3589644e2896645e5dc5ba9c38
+        with:
+          node-version: '22'
+      - run: npm ci --ignore-scripts --no-audit --no-fund && npm test
+      - run: npm prune --omit=dev --ignore-scripts --no-audit --no-fund && node package-bundle.mjs release
+      - id: publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          tag="v$(node -p 'require("./package.json").version')"
+          gh release create "$tag" release/*.mcpb release/server.json \
+            --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "RepCabin B2B Objection Drills $tag" \
+            --notes "A local MCP bundle with 12 fictional objection drills. Requires Node.js 22 or newer."
+          printf 'tag=%s\n' "$tag" >> "$GITHUB_OUTPUT"
+
+  registry:
+    needs: release
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    permissions:
+      contents: read
+      id-token: write
+    env:
+      RELEASE_TAG: ${{ needs.release.outputs.tag }}
+    steps:
+      - name: Publish the released bundle to the official MCP Registry
+        run: |
+          curl --fail --silent --show-error --location \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/server.json" \
+            --output server.json
+          curl --fail --silent --show-error --location \
+            "https://github.com/$GITHUB_REPOSITORY/releases/download/$RELEASE_TAG/repcabin-b2b-objection-drills.mcpb" \
+            --output drills.mcpb
+          bundle_hash="$(jq -er '.packages[0].fileSha256 | select(test("^[a-f0-9]{64}$"))' server.json)"
+          printf '%s  drills.mcpb\n' "$bundle_hash" | sha256sum -c -
+          curl --fail --silent --show-error --location \
+            https://github.com/modelcontextprotocol/registry/releases/download/v1.8.21/mcp-publisher_linux_amd64.tar.gz \
+            --output publisher.tar.gz
+          printf '%s\n' 'ca2e5b24e8fc2718be4bb58ab086b39b7d60c79840c24b2057bc3f36d6ab2a59  publisher.tar.gz' | sha256sum -c -
+          tar -xzf publisher.tar.gz mcp-publisher
+          ./mcp-publisher login github-oidc
+          ./mcp-publisher publish server.json
