@@ -2,6 +2,8 @@
 
 Run a 12-minute sales objection drill by keeping one buyer objection fixed, letting a rep answer without interruption, then replaying the exchange after one concrete correction. Write down the rep’s exact words and the buyer’s next response. Those two lines tell you what to coach and whether the second attempt changed the conversation.
 
+**Say your first reply out loud.** Try a fictional AI buyer in [general B2B practice](https://repcabin.com/try), [SaaS practice](https://repcabin.com/try/saas), or [staffing practice](https://repcabin.com/try/staffing). Use the drill below to revise one line and try it again. If you’re evaluating it for a team, check the [published per-rep pricing](https://repcabin.com/pricing).
+
 | Time | Manager does | Keep |
 | --- | --- | --- |
 | 0 to 2 | Pick one buyer line and one reason behind it. Give the rep the offer and who they are calling. Keep the reason to yourself. | Buyer line and scenario |
