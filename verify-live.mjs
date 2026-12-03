@@ -3,7 +3,13 @@ import { createHash } from "node:crypto";
 import { drills, practiceOrigin, practiceUrl } from "./catalog.mjs";
 
 const practices = [...new Set(drills.map(practiceUrl))];
-const editorialPages = [practiceOrigin + "/", practiceOrigin + "/pricing", practiceOrigin + "/drill-library", ...practices];
+const editorialPages = [
+  practiceOrigin + "/",
+  practiceOrigin + "/pricing",
+  practiceOrigin + "/trial-access",
+  practiceOrigin + "/drill-library",
+  ...practices,
+];
 const repo = "https://github.com/rawashdehibrahim250/b2b-objection-drills";
 const checked = [...editorialPages, "https://repcabin.com/try", "https://repcabin.com/pricing", repo];
 const sha256 = value => createHash("sha256").update(value).digest("hex");
