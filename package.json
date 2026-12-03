@@ -1,0 +1,23 @@
+{
+  "name": "repcabin-b2b-objection-drills",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Local MCP tools for 12 fictional B2B sales objection drills from RepCabin.",
+  "license": "MIT",
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "start": "node drill-mcp.mjs",
+    "test": "node --test test/*.test.mjs",
+    "verify:live": "node verify-live.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/server": "2.4.0",
+    "zod": "4.6.7"
+  },
+  "devDependencies": {
+    "@modelcontextprotocol/client": "2.4.0"
+  }
+}

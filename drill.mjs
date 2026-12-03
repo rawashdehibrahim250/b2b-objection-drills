@@ -1,12 +1,10 @@
-import {readFileSync} from "node:fs";
-
-const {drills} = JSON.parse(readFileSync(new URL("./drills.json", import.meta.url), "utf8"));
+import { drills, drillById } from "./catalog.mjs";
 const [argument, view = "rep", ...extra] = process.argv.slice(2);
 
 if ((!argument || argument === "list") && view === "rep" && extra.length === 0) {
   for (const drill of drills) console.log(`${drill.id}\t${drill.industry}`);
 } else {
-  const drill = drills.find(item => item.id === argument);
+  const drill = drillById.get(argument);
   if (!drill || !["rep", "manager"].includes(view) || extra.length > 0) {
     console.error("Usage: node drill.mjs list | <drill-id> [rep|manager]");
     process.exitCode = 1;

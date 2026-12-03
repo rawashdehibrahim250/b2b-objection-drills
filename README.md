@@ -38,6 +38,39 @@ node drill.mjs freight-backup manager
 
 Share the rep view before the drill. The manager view contains the first buyer line, private reason, and sample exchange. The CLI runs offline with Node.js and no dependencies.
 
+## Use the drills in an MCP client
+
+The local MCP server gives an agent the buyer’s opening line, then reveals the scripted concern and a coaching cue after the rep replies. It keeps the rep’s wording intact for the retry. The server runs over standard input and output without an account, API key, network connection, or automatic grade.
+
+```sh
+git clone https://github.com/rawashdehibrahim250/b2b-objection-drills.git
+cd b2b-objection-drills
+npm ci --ignore-scripts
+```
+
+Use Node.js 22 or newer. Add a local MCP connection using your checkout’s absolute path:
+
+```json
+{
+  "mcpServers": {
+    "repcabin-drills": {
+      "command": "node",
+      "args": ["/absolute/path/to/b2b-objection-drills/drill-mcp.mjs"]
+    }
+  }
+}
+```
+
+| Tool | What to do with it |
+| --- | --- |
+| `list_drills` | Choose one of 12 drills, optionally filtering by industry. |
+| `get_buyer_objection` | Read the fictional buyer’s opening line to the rep. |
+| `review_drill_reply` | Review the rep’s exact reply against one cue, then repeat the objection. |
+
+Call the review tool after the rep answers. The provided example is fictional. The local server makes no network requests or writes. Your MCP client may have its own transcript handling.
+
+Run `npm test` to verify the tools over a real MCP connection. Run `npm run verify:live` to check the published pages, canonicals, sitemap, and drill-data parity. The [daily GitHub workflow](.github/workflows/drill-verification.yml) runs these two checks. It checks availability and markup, and does not measure search positions or AI citations.
+
 ## Practice in a browser
 
 Start in the [drill library](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/drill-library), or choose [SaaS](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-saas), [staffing](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-staffing), [freight](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-freight), [solar](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-solar), [medical device](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-medical-device), or [financial services](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-financial-services). Enter a first reply, reveal the buyer’s concern, then replay the objection. The browser keeps your answers in the tab so you can compare them.
