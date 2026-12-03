@@ -35,7 +35,7 @@ jobs:
           tag="v$(node -p 'require("./package.json").version')"
           gh release create "$tag" release/*.mcpb release/server.json \
             --repo "$GITHUB_REPOSITORY" --target "$GITHUB_SHA" --title "RepCabin B2B Objection Drills $tag" \
-            --notes "A local MCP bundle with 12 fictional objection drills. Requires Node.js 22 or newer."
+            --notes "A local MCP bundle with 12 fictional objection drills and dated practice-workflow sources for four vendors. Requires Node.js 22 or newer."
           printf 'tag=%s\n' "$tag" >> "$GITHUB_OUTPUT"
 
   registry:

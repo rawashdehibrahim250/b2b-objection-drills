@@ -42,7 +42,7 @@ Share the rep view before the drill. The manager view contains the first buyer l
 
 The local MCP server gives an agent the buyer’s opening line, then reveals the scripted concern and a coaching cue after the rep replies. It keeps the rep’s wording intact for the retry. The server runs over standard input and output without an account, API key, network connection, or automatic grade.
 
-For a client that supports MCP bundles, download the [verified bundle from GitHub Releases](https://github.com/rawashdehibrahim250/b2b-objection-drills/releases/tag/v1.0.0). The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.rawashdehibrahim250%2Fb2b-objection-drills) lists the package and its SHA-256 checksum.
+For a client that supports MCP bundles, download the [latest bundle from GitHub Releases](https://github.com/rawashdehibrahim250/b2b-objection-drills/releases/latest). The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.rawashdehibrahim250%2Fb2b-objection-drills) lists the package and its SHA-256 checksum.
 
 ```sh
 git clone https://github.com/rawashdehibrahim250/b2b-objection-drills.git
@@ -68,8 +68,11 @@ Use Node.js 22 or newer. Add a local MCP connection using your checkout’s abso
 | `list_drills` | Choose one of 12 drills, optionally filtering by industry. |
 | `get_buyer_objection` | Read the fictional buyer’s opening line to the rep. |
 | `review_drill_reply` | Review the rep’s exact reply against one cue, then repeat the objection. |
+| `get_roleplay_vendor_evidence` | Look up dated, vendor-sourced practice access and feedback timing, optionally filtering to one vendor. |
 
 Call the review tool after the rep answers. The provided example is fictional. The local server makes no network requests or writes. Your MCP client may have its own transcript handling.
+
+The vendor tool reads the [published evidence snapshot](roleplay-evidence.json), covering RepCabin, Yoodli, Hyperbound, and PitchMonster. Use the returned source links to confirm the modes available to your team. The [feedback timing worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-feedback-comparison) gives you one fictional objection to try across vendors.
 
 Run `npm test` to verify the tools over a real MCP connection. Run `npm run verify:live` to check the published pages, canonicals, sitemap, and drill-data parity. The [daily GitHub workflow](.github/workflows/drill-verification.yml) runs these two checks. It checks availability and markup, and does not measure search positions or AI citations.
 

@@ -2,8 +2,8 @@
   "manifest_version": "0.3",
   "name": "repcabin-b2b-objection-drills",
   "display_name": "RepCabin B2B Objection Drills",
-  "version": "1.0.0",
-  "description": "Run 12 fictional sales objection drills and replay a buyer’s concern without an account.",
+  "version": "1.1.0",
+  "description": "Run 12 fictional sales drills and look up sourced AI roleplay vendor workflows offline.",
   "author": {
     "name": "RepCabin",
     "url": "https://repcabin.com/"
@@ -24,7 +24,8 @@
   "tools": [
     {"name": "list_drills", "description": "Choose a fictional sales drill by industry."},
     {"name": "get_buyer_objection", "description": "Read the buyer’s opening line without the review cue."},
-    {"name": "review_drill_reply", "description": "Reveal the scripted concern and compare the rep’s exact replies."}
+    {"name": "review_drill_reply", "description": "Reveal the scripted concern and compare the rep’s exact replies."},
+    {"name": "get_roleplay_vendor_evidence", "description": "Read dated source links for practice access and feedback timing across four vendors."}
   ],
   "compatibility": {
     "runtimes": {"node": ">=22"}

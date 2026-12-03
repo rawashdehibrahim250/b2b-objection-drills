@@ -13,7 +13,7 @@ const version = JSON.parse(await readFile(join(root, "package.json"), "utf8")).v
 if (manifest.version !== version) throw new Error("Package and bundle versions do not match.");
 
 await mkdir(target, { recursive: true });
-for (const file of ["LICENSE", "README.md", "catalog.mjs", "drill-mcp.mjs", "drills.json", "manifest.json", "package.json", "package-lock.json"]) {
+for (const file of ["LICENSE", "README.md", "catalog.mjs", "drill-mcp.mjs", "drills.json", "roleplay-evidence.json", "manifest.json", "package.json", "package-lock.json"]) {
   await copyFile(join(root, file), join(staged, file));
 }
 await cp(join(root, "node_modules"), join(staged, "node_modules"), { recursive: true });
@@ -30,7 +30,7 @@ const descriptor = {
   $schema: "https://static.modelcontextprotocol.io/schemas/2025-12-11/server.schema.json",
   name: "io.github.rawashdehibrahim250/b2b-objection-drills",
   title: "RepCabin B2B Objection Drills",
-  description: "Practice 12 fictional sales objections and review the rep’s exact reply before a retry.",
+  description: "Practice 12 fictional sales objections and compare sourced AI roleplay workflows offline.",
   repository: { url: repo, source: "github" },
   version,
   packages: [{

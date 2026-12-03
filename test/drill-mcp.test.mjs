@@ -13,7 +13,7 @@ test("an MCP client can run all fictional drills without seeing review cues befo
   context.after(() => client.close());
   await client.connect(transport);
   const { tools } = await client.listTools();
-  assert.deepEqual(tools.map(tool => tool.name).sort(), ["get_buyer_objection", "list_drills", "review_drill_reply"]);
+  assert.deepEqual(tools.map(tool => tool.name).sort(), ["get_buyer_objection", "get_roleplay_vendor_evidence", "list_drills", "review_drill_reply"]);
   assert.ok(tools.every(tool => tool.annotations.readOnlyHint && !tool.annotations.openWorldHint));
   const all = await client.callTool({ name: "list_drills", arguments: {} });
   assert.equal(all.structuredContent.drills.length, 12);
@@ -51,4 +51,15 @@ test("an MCP client can run all fictional drills without seeing review cues befo
     assert.equal(invalid.isError, true);
     assert.equal(invalid.structuredContent?.fictionalBuyerConcern, undefined);
   }
+  const vendorTool = "get_roleplay_vendor_evidence";
+  const snapshot = (await client.callTool({ name: vendorTool, arguments: {} })).structuredContent;
+  assert.match(snapshot.checkedOn, /^\d{4}-\d{2}-\d{2}$/);
+  assert.deepEqual(snapshot.vendors.map(vendor => vendor.id), ["repcabin", "yoodli", "hyperbound", "pitchmonster"]);
+  assert.ok(snapshot.vendors.every(vendor => vendor.feedback.sourceUrl.startsWith("https://")));
+  assert.ok(snapshot.vendors.every(vendor => vendor.practiceEntry.url.startsWith("https://")));
+  const selection = await client.callTool({ name: vendorTool, arguments: { vendor: "yoodli" } });
+  assert.deepEqual(selection.structuredContent, { ...snapshot, vendors: [snapshot.vendors[1]] });
+  assert.match(selection.structuredContent.vendors[0].feedback.summary, /when the learner asks/);
+  const invalidVendor = await client.callTool({ name: vendorTool, arguments: { vendor: "unknown" } });
+  assert.equal(invalidVendor.isError, true);
 });

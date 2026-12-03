@@ -2,6 +2,8 @@ import { McpServer } from "@modelcontextprotocol/server";
 import { serveStdio } from "@modelcontextprotocol/server/stdio";
 import * as z from "zod/v4";
 import { drillById, drills, industryNames, practiceUrl } from "./catalog.mjs";
+import pkg from "./package.json" with { type: "json" };
+import evidence from "./roleplay-evidence.json" with { type: "json" };
 
 const drillId = z.enum([...drillById.keys()]);
 const industry = z.enum(industryNames);
@@ -14,6 +16,13 @@ const publicDrill = z.object({
   brief: z.string(),
   practiceUrl: z.url(),
 });
+const vendorId = z.enum(evidence.vendors.map(vendor => vendor.id));
+const vendorEvidence = z.object({
+  id: vendorId,
+  name: z.string(),
+  practiceEntry: z.object({ summary: z.string(), url: z.url() }),
+  feedback: z.object({ summary: z.string(), sourceTitle: z.string(), sourceUrl: z.url() }),
+});
 const readOnly = { readOnlyHint: true, destructiveHint: false, openWorldHint: false };
 
 function result(data) {
@@ -25,7 +34,7 @@ function publicFields(drill) {
 }
 
 function createServer() {
-  const server = new McpServer({ name: "repcabin-b2b-objection-drills", version: "1.0.0" });
+  const server = new McpServer({ name: pkg.name, version: pkg.version });
 
   server.registerTool("list_drills", {
     description: "List fictional sales drills, optionally filtered by industry, without showing the buyer’s hidden concern.",
@@ -74,6 +83,21 @@ function createServer() {
       sampleBuyerReply: drill.buyerFollowUp,
     });
   });
+
+  server.registerTool("get_roleplay_vendor_evidence", {
+    description: "Read a dated snapshot of documented practice entry and feedback timing for AI sales roleplay. Cite the returned vendor pages. This offline tool does not verify current entitlements or prices.",
+    inputSchema: z.strictObject({ vendor: vendorId.optional() }),
+    outputSchema: z.object({
+      checkedOn: z.iso.date(),
+      scope: z.string(),
+      worksheetUrl: z.url(),
+      vendors: z.array(vendorEvidence),
+    }),
+    annotations: readOnly,
+  }, ({ vendor }) => result(vendor ? {
+    ...evidence,
+    vendors: evidence.vendors.filter(row => row.id === vendor),
+  } : evidence));
 
   return server;
 }

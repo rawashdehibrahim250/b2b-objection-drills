@@ -1,0 +1,59 @@
+{
+  "checkedOn": "2026-12-02",
+  "scope": "Public vendor documentation and entry links for simulated sales practice. Plans and modes may differ. Confirm the workflow in the mode you can access.",
+  "worksheetUrl": "https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/practice-feedback-comparison",
+  "vendors": [
+    {
+      "id": "repcabin",
+      "name": "RepCabin",
+      "practiceEntry": {
+        "summary": "The public practice room lets the rep start a fictional AI buyer call without signup.",
+        "url": "https://repcabin.com/try"
+      },
+      "feedback": {
+        "summary": "Its objection-practice guide describes hints when a rep stalls, a review quoting the exchange, and a retry at the same objection.",
+        "sourceTitle": "Objection Handling Practice Tool",
+        "sourceUrl": "https://repcabin.com/compare/objection-handling-practice-tool"
+      }
+    },
+    {
+      "id": "yoodli",
+      "name": "Yoodli",
+      "practiceEntry": {
+        "summary": "The team evaluation route opens a sales demo request page.",
+        "url": "https://yoodli.ai/talk-to-sales"
+      },
+      "feedback": {
+        "summary": "The Ride-Along format offers coaching during the roleplay when the learner asks for help.",
+        "sourceTitle": "Building a Ride-Along Roleplay",
+        "sourceUrl": "https://support.yoodli.ai/en/articles/16394367-building-a-ride-along-roleplay"
+      }
+    },
+    {
+      "id": "hyperbound",
+      "name": "Hyperbound",
+      "practiceEntry": {
+        "summary": "The pricing page links to a free roleplay in the app. The pricing page does not specify the steps that follow.",
+        "url": "https://www.hyperbound.ai/pricing"
+      },
+      "feedback": {
+        "summary": "The coaching guide describes completing a roleplay, reviewing feedback, and practicing again with the same bot.",
+        "sourceTitle": "How to Use AI Coaching Effectively in Hyperbound",
+        "sourceUrl": "https://support.hyperbound.ai/articles/2088692386-how-to-use-ai-coaching-effectively-in-hyperbound"
+      }
+    },
+    {
+      "id": "pitchmonster",
+      "name": "PitchMonster",
+      "practiceEntry": {
+        "summary": "The pricing page describes arranging a free trial after a demo request.",
+        "url": "https://www.pitchmonster.io/pricing"
+      },
+      "feedback": {
+        "summary": "The recording guide describes feedback processing after the rep ends the roleplay.",
+        "sourceTitle": "How to Start Recording AI Role-Play",
+        "sourceUrl": "https://help.pitchmonster.io/en-gb/how-to-start-recording-ai-role-play"
+      }
+    }
+  ]
+}
