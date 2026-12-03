@@ -84,6 +84,12 @@ Start in the [drill library](https://roleplay-evaluation-worksheet.finalnarwhal.
 
 ## Use the standalone Agent Skill
 
+Generate a drill prompt for a local agent that can read the drill dataset.
+
+```bash
+npx skills use rawashdehibrahim250/b2b-objection-drills@repcabin-objection-drills
+```
+
 Copy the [`repcabin-objection-drills` folder](skills/repcabin-objection-drills) into a skills directory supported by your agent. It includes its own copy of the 12-drill dataset and supports a rep workflow and a manager workflow. The skill does not require a local MCP server.
 
 ## Five buyer lines to run next
