@@ -100,4 +100,6 @@ Save this worksheet in your team’s playbook or run the incumbent-vendor object
 
 If you’re comparing vendors, use the [same-objection comparison worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/) to keep the first reply and replay fixed. Use the [trial access comparison](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/trial-access) to see what each vendor asks for before you can try a practice call. Use the [Excel quote workbook](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/vendor-quote-workbook.xlsx) to compare seat rates, recurring fees, and the first payment.
 
+For a published-price comparison, [price RepCabin and SalesRoleplay.app at your team size](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/repcabin-vs-salesroleplay-app#team-cost). The calculator shows billed seats and applies SalesRoleplay.app’s Starter and Professional seat minimums.
+
 The scripts and drill data are available under the [MIT License](LICENSE).
