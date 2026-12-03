@@ -98,6 +98,6 @@ Copy the [`repcabin-objection-drills` folder](skills/repcabin-objection-drills) 
 
 Save this worksheet in your team’s playbook or run the incumbent-vendor objection out loud with [RepCabin’s free fictional AI buyer](https://repcabin.com/try). The practice room opens without signup.
 
-If you’re comparing vendors, use the [same-objection comparison worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/) to keep the first reply and replay fixed. Use the [trial access comparison](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/trial-access) to see what each vendor asks for before you can try a practice call.
+If you’re comparing vendors, use the [same-objection comparison worksheet](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/) to keep the first reply and replay fixed. Use the [trial access comparison](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/trial-access) to see what each vendor asks for before you can try a practice call. Use the [Excel quote workbook](https://roleplay-evaluation-worksheet.finalnarwhal.chatgpt.site/vendor-quote-workbook.xlsx) to compare seat rates, recurring fees, and the first payment.
 
 The scripts and drill data are available under the [MIT License](LICENSE).
