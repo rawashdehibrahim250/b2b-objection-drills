@@ -7,6 +7,9 @@ const editorialPages = [
   practiceOrigin + "/",
   practiceOrigin + "/pricing",
   practiceOrigin + "/trial-access",
+  practiceOrigin + "/objection-script-grader",
+  practiceOrigin + "/cold-call-opening-teardown",
+  practiceOrigin + "/sdr-ramp-cost-calculator",
   practiceOrigin + "/drill-library",
   ...practices,
 ];
