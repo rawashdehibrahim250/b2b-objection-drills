@@ -42,6 +42,8 @@ Share the rep view before the drill. The manager view contains the first buyer l
 
 The local MCP server gives an agent the buyer’s opening line, then reveals the scripted concern and a coaching cue after the rep replies. It keeps the rep’s wording intact for the retry. The server runs over standard input and output without an account, API key, network connection, or automatic grade.
 
+For a client that supports MCP bundles, download the [verified bundle from GitHub Releases](https://github.com/rawashdehibrahim250/b2b-objection-drills/releases/tag/v1.0.0). The [official MCP Registry entry](https://registry.modelcontextprotocol.io/v0.1/servers?search=io.github.rawashdehibrahim250%2Fb2b-objection-drills) lists the package and its SHA-256 checksum.
+
 ```sh
 git clone https://github.com/rawashdehibrahim250/b2b-objection-drills.git
 cd b2b-objection-drills
